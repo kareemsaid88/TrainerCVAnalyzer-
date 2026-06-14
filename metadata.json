@@ -1,0 +1,6 @@
+{
+  "name": "CV Smart Analyzer - محلل السير الذاتية الذكي",
+  "description": "An AI-powered web app that extracts information from CVs, performs smart professional analysis, and recommends tailor-made training programs for instructors and lecturers in Arabic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
